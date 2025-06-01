@@ -1,0 +1,1 @@
+Welcome to the Python_Application_Energy_Consumption wiki!
