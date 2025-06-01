@@ -45,7 +45,7 @@ Then in your home directory, run:
 ```bash
 git clone https://github.com/oskarbreindahl/Python_Application_Energy_Consumption.git
 ```
-Navigate to the _scripts_ directory:
+Navigate to the _scripts/experiment_ directory:
 ```bash
 cd Python_Application_Energy_Consumption/scripts/experiment
 ```
@@ -54,3 +54,9 @@ Run the appropriate install script (`alpine` for Alpine, `freebsd` for FreeBSD, 
 bash install_python_alpine.sh
 ```
 The install script should now automatically install all the versions of Python used in the thesis experiment (`3.9.22`, `3.10.17`, `3.11.12`, `3.12.10` `3.13.3`). The installation process may take several hours.
+
+# Setting up devices
+
+![Experiment design](https://github.com/user-attachments/assets/5005500c-552e-4887-bad4-d42b8a7ceaeb)
+
+With all Python versions installed, we are ready to set up the experiment as seen above. Firstly, we need to setup and SSH connection from the controller PC to the Raspberry Pi, preferably with `root` access. For instructions for doing this, see the following guides: [Alpine](https://wiki.alpinelinux.org/wiki/Setting_up_a_SSH_server), [FreeBSD](https://man.freebsd.org/cgi/man.cgi?ssh), [Manjaro (Arch)](https://wiki.archlinux.org/title/OpenSSH), [Ubuntu](https://documentation.ubuntu.com/server/how-to/security/openssh-server/index.html). We then need to connect the devices: The power outlet from the Otii Ace Pro should be plugged into the Raspberry Pis power port, the Otii Ace should be connected to the controller PC via USB and the Controller PC and Raspberry Pi should be connected via ethernet cable to the same local network for a stable SSH connection between them. Make sure the [Otii 3 software](https://www.qoitech.com/software/) is installed on the controller computer. You are now ready to run the experiment.
